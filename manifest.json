@@ -1,0 +1,20 @@
+{
+  "name": "Mi Constancia 2027",
+  "short_name": "Mi Constancia",
+  "description": "Tu disciplina, tu esfuerzo y tu progreso.",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
